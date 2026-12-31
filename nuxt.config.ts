@@ -39,5 +39,10 @@ export default defineNuxtConfig({
 
   css: ["~/assets/css/main.css"],
 
+  // Nuxt 4 turns this rule on by default; keep the Nuxt 3 behaviour
+  typescript: {
+    tsConfig: { compilerOptions: { noUncheckedIndexedAccess: false } },
+  },
+
   compatibilityDate: "2025-03-25",
 });

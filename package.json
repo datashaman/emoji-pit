@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
@@ -18,7 +21,7 @@
     "better-sqlite3": "^12.8.0",
     "dotenv": "^17.3.1",
     "gemoji": "^8.1.0",
-    "nuxt": "^3.17.2",
+    "nuxt": "^4.7.1",
     "vue": "^3.5.48"
   },
   "devDependencies": {
@@ -30,5 +33,16 @@
     "typescript-eslint": "^8.57.2",
     "vitest": "^4.1.1",
     "vue-tsc": "~3.2.6"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.2.3"
+    },
+    "@vercel/nft": {
+      "glob": "^15.0.20"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.31"
+    }
   }
 }
