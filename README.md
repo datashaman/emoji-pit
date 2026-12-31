@@ -31,6 +31,8 @@ cp .env.example .env
 
 ### 3. Run
 
+Requires Node.js 22.22.3 or later in the 22 series, 24.15 or later in the 24 series, or 26 and up.
+
 ```bash
 npm install
 npm run dev

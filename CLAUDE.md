@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-Emoji Pit — a real-time visualization that shows Slack emoji reactions falling and piling up with Matter.js physics. Supports multiple Slack workspaces via OAuth. Built with Nuxt 3, @slack/web-api, and Nitro WebSockets.
+Emoji Pit — a real-time visualization that shows Slack emoji reactions falling and piling up with Matter.js physics. Supports multiple Slack workspaces via OAuth. Built with Nuxt 4, @slack/web-api, and Nitro WebSockets.
 
 ## Commands
 
@@ -58,7 +58,7 @@ Emoji groups (buckets) are configurable per workspace and per user. Workspace ad
 
 ## Tech Stack
 
-- Nuxt 3 with Nitro (node-server preset)
+- Nuxt 4 with Nitro (node-server preset)
 - TypeScript with strict mode
 - ESLint flat config with typescript-eslint
 - Matter.js for 2D physics (CDN)
